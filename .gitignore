@@ -1,0 +1,8 @@
+fruntend/node_modules
+node_modules
+dist
+build
+fruntend/node_modules
+fruntend/dist
+fruntend/build
+.env

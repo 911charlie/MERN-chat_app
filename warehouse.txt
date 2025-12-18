@@ -1,0 +1,3 @@
+Mongodb database user:
+username: arnavb47_db_user
+password: 2f4ibsICBixdP9B3
